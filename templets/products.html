@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Delicious Bites</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-utensils"></i> Delicious Bites</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link active">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Discover our premium collection of food and beverage products</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <!-- Filter Options -->
+            <div class="filter-container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Products</button>
+                    <button class="filter-btn" data-filter="beverages">Beverages</button>
+                    <button class="filter-btn" data-filter="bakery">Bakery</button>
+                    <button class="filter-btn" data-filter="pantry">Pantry</button>
+                    <button class="filter-btn" data-filter="snacks">Snacks</button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid-full">
+                <!-- Beverages -->
+                <div class="product-card" data-category="beverages">
+                    <div class="product-image">
+                        <img src="assets/images/Organic Coffee Blend.jpg" alt="Organic Coffee Blend" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Organic Coffee Blend</h3>
+                        <p>A smooth, rich blend of organic coffee beans with notes of chocolate and caramel.</p>
+                        <div class="product-price">$14.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="beverages">
+                    <div class="product-image">
+                        <img src="assets/images/Premium Green Tea.jpg" alt="Premium Green Tea" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Green Tea</h3>
+                        <p>Hand-picked green tea leaves with a delicate flavor and natural antioxidants.</p>
+                        <div class="product-price">$19.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="beverages">
+                    <div class="product-image">
+                        <img src="assets/images/Fresh Orange Juice.jpg" alt="Fresh Orange Juice" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fresh Orange Juice</h3>
+                        <p>100% pure orange juice, freshly squeezed and packed with vitamin C.</p>
+                        <div class="product-price">$7.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Bakery -->
+                <div class="product-card" data-category="bakery">
+                    <div class="product-image">
+                        <img src="assets/images/Artisan Sourdough Bread.jpg" alt="Artisan Sourdough Bread" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Sourdough Bread</h3>
+                        <p>Handcrafted sourdough bread made with traditional fermentation methods and organic flour.</p>
+                        <div class="product-price">$8.49</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bakery">
+                    <div class="product-image">
+                        <img src="assets/images/Butter Croissants (6-pack).jpg" alt="Butter Croissants" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Butter Croissants (6-pack)</h3>
+                        <p>Flaky, buttery croissants baked fresh daily with authentic French techniques.</p>
+                        <div class="product-price">$12.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bakery">
+                    <div class="product-image">
+                        <img src="assets/images/Blueberry Muffins (4-pack).jpg" alt="Blueberry Muffins" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Blueberry Muffins (4-pack)</h3>
+                        <p>Moist and fluffy muffins bursting with fresh blueberries and a hint of lemon.</p>
+                        <div class="product-price">$9.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Pantry -->
+                <div class="product-card" data-category="pantry">
+                    <div class="product-image">
+                        <img src="assets/images/Premium Honey Collection.jpg" alt="Premium Honey Collection" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Honey Collection</h3>
+                        <p>Pure, raw honey harvested from sustainable apiaries, perfect for tea, baking, or straight from the jar.</p>
+                        <div class="product-price">$12.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pantry">
+                    <div class="product-image">
+                        <img src="assets/images/Organic Pasta Selection.jpg" alt="Organic Pasta Selection" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Organic Pasta Selection</h3>
+                        <p>Premium durum wheat pasta in various shapes, made with traditional Italian methods.</p>
+                        <div class="product-price">$6.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pantry">
+                    <div class="product-image">
+                        <img src="assets/images/Extra Virgin Olive Oil.jpg" alt="Extra Virgin Olive Oil" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Extra Virgin Olive Oil</h3>
+                        <p>Cold-pressed extra virgin olive oil from Mediterranean olives, perfect for cooking and dressing.</p>
+                        <div class="product-price">$24.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Snacks -->
+                <div class="product-card" data-category="snacks">
+                    <div class="product-image">
+                        <img src="assets/images/Mixed Nuts & Seeds.jpg" alt="Mixed Nuts & Seeds" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mixed Nuts & Seeds</h3>
+                        <p>A premium blend of almonds, walnuts, cashews, and pumpkin seeds, lightly salted.</p>
+                        <div class="product-price">$15.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="snacks">
+                    <div class="product-image">
+                        <img src="assets/images/Artisan Dark Chocolate.jpg" alt="Artisan Dark Chocolate" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Dark Chocolate</h3>
+                        <p>70% cacao dark chocolate bar made from single-origin beans with subtle fruity notes.</p>
+                        <div class="product-price">$8.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="snacks">
+                    <div class="product-image">
+                        <img src="assets/images/Gourmet Potato Chips.jpg" alt="Gourmet Potato Chips" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gourmet Potato Chips</h3>
+                        <p>Kettle-cooked potato chips made from locally sourced potatoes with sea salt.</p>
+                        <div class="product-price">$5.99</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Delicious Bites</h3>
+                    <p>Premium food and beverage products with quality ingredients and exceptional taste.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street<br>Taste City, TC 12345</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@deliciousbites.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Delicious Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Product filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(button => button.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                productCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Add to cart functionality (demo)
+        const addToCartBtns = document.querySelectorAll('.add-to-cart-btn');
+        addToCartBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const originalText = btn.textContent;
+                btn.textContent = 'Added!';
+                btn.style.backgroundColor = '#27ae60';
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.style.backgroundColor = '';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
